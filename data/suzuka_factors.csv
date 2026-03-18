@@ -1,0 +1,17 @@
+# Suzuka Circuit characteristics - affects car performance
+# These are scoring weights for how much each factor matters at Suzuka
+
+circuit_name,Suzuka
+circuit_type,High-Downforce Technical
+lap_length_km,5.807
+laps,53
+key_corners,"S-Curves, Degner, 130R, Spoon, Casio"
+
+# How much each factor matters at Suzuka (weight 0-1)
+factor,weight,notes
+qualifying_position,0.35,"Suzuka is hard to overtake - grid position is crucial"
+car_downforce_level,0.20,"High-speed corners need aero balance"
+power_unit_performance,0.20,"Long straights + new 2026 50/50 hybrid rules"
+driver_suzuka_experience,0.10,"Track knowledge matters at this complex circuit"
+current_form,0.10,"Momentum from recent races"
+reliability,0.05,"53 laps, mechanical stress"

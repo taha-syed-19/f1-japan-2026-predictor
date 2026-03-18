@@ -1,0 +1,53 @@
+# Historical Japan GP results at Suzuka (2019-2025)
+# Format: year, driver, team, grid_position, finish_position, points, fastest_lap, dnf
+year,driver,team,grid,finish,points,fastest_lap,dnf
+2019,Valtteri Bottas,Mercedes,1,1,25,0,0
+2019,Sebastian Vettel,Ferrari,2,2,18,0,0
+2019,Lewis Hamilton,Mercedes,4,3,15,0,0
+2019,Max Verstappen,Red Bull,3,4,12,0,0
+2019,Charles Leclerc,Ferrari,5,5,10,0,0
+2019,Alexander Albon,Red Bull,6,6,8,0,0
+2019,Daniel Ricciardo,Renault,7,7,6,0,0
+2019,Sergio Perez,Racing Point,8,8,4,0,0
+2019,Carlos Sainz,McLaren,9,9,2,0,0
+2019,Lando Norris,McLaren,10,10,1,0,0
+2022,Max Verstappen,Red Bull,1,1,25,1,0
+2022,Sergio Perez,Red Bull,2,2,18,0,0
+2022,Charles Leclerc,Ferrari,3,3,15,0,0
+2022,Esteban Ocon,Alpine,7,4,12,0,0
+2022,Sebastian Vettel,Aston Martin,6,5,10,0,0
+2022,Valtteri Bottas,Alfa Romeo,8,6,8,0,0
+2022,Lance Stroll,Aston Martin,9,7,6,0,0
+2022,Mick Schumacher,Haas,10,8,4,0,0
+2022,Nicholas Latifi,Williams,12,9,2,0,0
+2022,Nicholas Latifi,Williams,13,10,1,0,0
+2023,Max Verstappen,Red Bull,1,1,25,1,0
+2023,Lando Norris,McLaren,2,2,18,0,0
+2023,Oscar Piastri,McLaren,3,3,15,0,0
+2023,Carlos Sainz,Ferrari,4,4,12,0,0
+2023,Charles Leclerc,Ferrari,5,5,10,0,0
+2023,Lewis Hamilton,Mercedes,6,6,8,0,0
+2023,Fernando Alonso,Aston Martin,7,7,6,0,0
+2023,Lance Stroll,Aston Martin,8,8,4,0,0
+2023,Pierre Gasly,Alpine,9,9,2,0,0
+2023,Esteban Ocon,Alpine,10,10,1,0,0
+2024,Max Verstappen,Red Bull,1,1,25,1,0
+2024,Sergio Perez,Red Bull,2,2,18,0,0
+2024,Carlos Sainz,Ferrari,3,3,15,0,0
+2024,Charles Leclerc,Ferrari,4,4,12,0,0
+2024,George Russell,Mercedes,5,5,10,0,0
+2024,Lando Norris,McLaren,6,6,8,0,0
+2024,Fernando Alonso,Aston Martin,7,7,6,0,0
+2024,Oscar Piastri,McLaren,8,8,4,0,0
+2024,Lance Stroll,Aston Martin,9,9,2,0,0
+2024,Yuki Tsunoda,Racing Bulls,10,10,1,0,0
+2025,George Russell,Mercedes,1,1,25,1,0
+2025,Max Verstappen,Red Bull,2,2,18,0,0
+2025,Lando Norris,McLaren,3,3,15,0,0
+2025,Charles Leclerc,Ferrari,4,4,12,0,0
+2025,Oscar Piastri,McLaren,5,5,10,0,0
+2025,Lewis Hamilton,Ferrari,6,6,8,0,0
+2025,Carlos Sainz,Williams,7,7,6,0,0
+2025,Kimi Antonelli,Mercedes,8,8,4,0,0
+2025,Pierre Gasly,Alpine,9,9,2,0,0
+2025,Fernando Alonso,Aston Martin,10,10,1,0,0

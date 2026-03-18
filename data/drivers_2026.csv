@@ -1,0 +1,33 @@
+# 2026 F1 Driver & Team Data (after 2 races: Australia + China)
+# championship_points = real points after 2 races
+# form_score = avg finish position last 2 races (lower = better)
+# suzuka_best_finish = best historical finish at Suzuka
+# suzuka_avg_finish = average finish at Suzuka (last 3 appearances)
+# team_power_unit = engine supplier (key in 2026 new regs)
+# quali_avg = average qualifying position last 2 races
+# reliability_score = 1-10 (10 = most reliable)
+# 2026_car_competitiveness = 1-10 based on early season pace
+
+driver,team,championship_points,form_score,suzuka_best_finish,suzuka_avg_finish,team_power_unit,quali_avg,reliability_score,car_competitiveness_2026,experience_suzuka_races,age
+George Russell,Mercedes,51,1.5,1,2.5,Mercedes,1.5,9,9.5,5,28
+Kimi Antonelli,Mercedes,47,2.5,8,8.0,Mercedes,2.0,9,9.5,1,19
+Charles Leclerc,Ferrari,34,3.5,3,4.0,Ferrari,3.5,8,8.5,6,28
+Lewis Hamilton,Ferrari,33,4.0,3,4.5,Ferrari,4.0,8,8.5,15,38
+Oliver Bearman,Haas,17,5.5,99,99.0,Ferrari,6.0,7,6.5,0,20
+Lando Norris,McLaren,15,6.0,2,3.5,Mercedes,5.5,6,7.0,4,26
+Pierre Gasly,Alpine,9,7.5,9,9.0,Renault,7.5,7,6.0,6,29
+Max Verstappen,Red Bull,8,8.0,1,1.5,Ford,7.0,5,6.5,7,28
+Liam Lawson,Racing Bulls,8,8.5,99,99.0,Ford,8.5,7,6.0,1,23
+Arvid Lindblad,Racing Bulls,4,9.0,99,99.0,Ford,9.0,7,6.0,0,18
+Isack Hadjar,Red Bull,4,9.5,99,99.0,Ford,9.5,6,6.5,0,21
+Oscar Piastri,McLaren,3,10.0,3,4.5,Mercedes,6.0,6,7.0,3,24
+Carlos Sainz,Williams,2,11.0,3,5.0,Mercedes,10.5,7,5.5,7,31
+Gabriel Bortoleto,Audi,2,11.5,99,99.0,Audi,11.0,6,4.5,0,21
+Franco Colapinto,Alpine,1,12.0,99,99.0,Renault,12.0,6,6.0,0,22
+Esteban Ocon,Haas,0,13.0,4,7.0,Ferrari,13.0,7,6.5,5,29
+Nico Hulkenberg,Audi,0,14.0,7,9.0,Audi,14.0,7,4.5,8,38
+Alexander Albon,Williams,0,15.0,8,10.0,Mercedes,15.0,7,5.5,5,29
+Valtteri Bottas,Cadillac,0,16.0,6,8.0,GM,16.0,6,4.0,8,37
+Sergio Perez,Cadillac,0,17.0,2,4.0,GM,17.0,5,4.0,9,36
+Fernando Alonso,Aston Martin,0,18.0,7,9.0,Mercedes,18.0,6,4.5,12,44
+Lance Stroll,Aston Martin,0,19.0,7,9.5,Mercedes,19.0,6,4.5,6,28
